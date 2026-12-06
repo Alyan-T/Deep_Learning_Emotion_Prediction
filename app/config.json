@@ -1,0 +1,22 @@
+{
+  "encoder": "intfloat/multilingual-e5-base",
+  "prefix": "query: ",
+  "pooling": "mean",
+  "max_len": 192,
+  "classes": [
+    "neutral",
+    "happy",
+    "sad",
+    "anger",
+    "fear",
+    "surprise",
+    "disgust",
+    "contempt",
+    "sarcastic",
+    "excited",
+    "sympathetic",
+    "hopeful"
+  ],
+  "bin_minutes": 5,
+  "model_name": "e5 + MLP"
+}

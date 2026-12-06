@@ -1,0 +1,12 @@
+*.csv
+*.mp3
+*.wav
+*.zip
+*.rar
+*.ipynb
+*.tex
+cleaned/
+figs/
+tables/
+streamlit outputs/
+__pycache__/
