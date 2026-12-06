@@ -95,4 +95,5 @@ The podcast audio and annotated data come from the course dataset and are not re
 
 ## Authors
 
-_Name 1, Name 2_
+M. Alyan Tariq, Sanial
+
